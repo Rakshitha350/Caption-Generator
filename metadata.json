@@ -1,0 +1,5 @@
+{
+  "name": "Captio - Smart Caption Generator",
+  "description": "Generate platform-perfect, human-like social media captions for Instagram, LinkedIn, and WhatsApp using Gemini AI.",
+  "requestFramePermissions": []
+}
